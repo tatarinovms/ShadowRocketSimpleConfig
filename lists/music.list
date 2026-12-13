@@ -14,3 +14,5 @@ DOMAIN-KEYWORD,spotify
 USER-AGENT,Spotify*
 DOMAIN-SUFFIX,spotify.com
 DOMAIN-SUFFIX,tidal.com
+DOMAIN,pscdn.co
+DOMAIN,spoti.fi
